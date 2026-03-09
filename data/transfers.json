@@ -1,0 +1,21 @@
+[
+  {
+    "sourceWarehouseId": 1,
+    "destinationWarehouseId": 2,
+    "productId": 1,
+    "quantity": 2,
+    "status": "completed",
+    "timestamp": "2026-03-09T08:30:53.398Z",
+    "id": 1,
+    "completedAt": "2026-03-09T08:31:15.923Z"
+  },
+  {
+    "sourceWarehouseId": 1,
+    "destinationWarehouseId": 3,
+    "productId": 2,
+    "quantity": 1,
+    "status": "pending",
+    "timestamp": "2026-03-09T09:43:49.447Z",
+    "id": 2
+  }
+]
